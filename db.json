@@ -1,0 +1,31 @@
+{
+  "films": [
+    {
+      "id": 2,
+      "title": "Manos: The Hands of Fate",
+      "runtime": "95 minutes",
+      "capacity": 50,
+      "showtime": "06:30PM",
+      "tickets_sold": 26,
+      "description": "A family gets lost on the road and stumbles upon a hidden cult led by the sinister Master and his servant Torgo.",
+      "poster": "https://i.imgur.com/J5LVHEL.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "film_id": 1,
+      "number_of_tickets": 1,
+      "id": 1
+    },
+    {
+      "film_id": 1,
+      "number_of_tickets": 1,
+      "id": 2
+    },
+    {
+      "film_id": 2,
+      "number_of_tickets": 1,
+      "id": 3
+    }
+  ]
+}
